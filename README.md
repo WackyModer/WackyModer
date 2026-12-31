@@ -1,6 +1,6 @@
 ### Hello!
  
-I am a 15 (may be out of date) year old developer from Washington state (Northwest corner of the "main US" area)
+I am a developer from Washington state (Northwest corner of the "main US" area)
 
 I primarily program in the following languages:
 
@@ -18,5 +18,3 @@ I primarily program in the following languages:
 
 #### Visitor count!
 <img src="https://profile-counter.glitch.me/wackymoder/count.svg" />
-
-![trofy :3](https://github-profile-trophy.vercel.app/?username=wackymoder&theme=juicyfresh&no-frame=true&row=1&&margin-w=20&no-bg=true)
