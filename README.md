@@ -1,6 +1,6 @@
 ### Hello!
  
-I am a developer from Washington state (Northwest corner of the "main US" area)
+I am a developer from Washington state within the U.S/
 
 I primarily program in the following languages:
 
